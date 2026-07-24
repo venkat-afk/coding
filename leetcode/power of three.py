@@ -9,4 +9,4 @@ class Solution(object):
         return n == 1
 n = int(input("Enter a number: "))
 sol = Solution()
-print(sol.isPowerOfThree(n))
+print(sol.isPowerOfThree(n)) #time complexity is O(log3(n))
